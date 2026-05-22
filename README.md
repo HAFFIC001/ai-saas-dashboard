@@ -1,36 +1,182 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI SaaS Dashboard
 
-## Getting Started
+A modern AI SaaS Dashboard built with Next.js, TypeScript, Tailwind CSS, and Recharts.
 
-First, run the development server:
+This project includes:
+- Authentication system
+- Analytics dashboard
+- Documents manager
+- Notifications center
+- User profile
+- Settings panel
+- Help & Support page
+- Responsive sidebar navigation
+- Interactive charts
+- Persistent login state
+
+---
+
+# Tech Stack
+
+- Next.js 15
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+---
+
+# Features
+
+## Authentication
+- Login
+- Signup
+- Logout
+- Persistent user session using localStorage
+
+## Dashboard
+- Revenue cards
+- User analytics
+- AI request metrics
+- Growth charts
+
+## Analytics
+- Revenue overview
+- Traffic sources
+- Transactions
+- System metrics
+
+## Documents
+- File manager UI
+- Upload section
+- Storage overview
+- Recent documents
+
+## Notifications
+- Activity feed
+- AI alerts
+- Payment notifications
+- Critical system alerts
+
+## Profile
+- User profile
+- Skills section
+- Connected accounts
+- Activity timeline
+
+## Settings
+- Notification settings
+- Security settings
+- Preferences
+- Privacy controls
+
+## Help & Support
+- FAQ section
+- Documentation
+- Live support cards
+
+---
+
+# Folder Structure
+
+```bash
+app/
+│
+├── components/
+│   ├── Navbar.tsx
+│   ├── Sidebar.tsx
+│   ├── DashboardCard.tsx
+│   ├── Charts.tsx
+│   ├── AnalyticsPage.tsx
+│   ├── DocumentsPage.tsx
+│   ├── NotificationsPage.tsx
+│   ├── ProfilePage.tsx
+│   ├── SettingsPage.tsx
+│   ├── HelpPage.tsx
+│   └── LoginPage.tsx
+│
+├── context/
+│   └── AuthContext.tsx
+│
+├── globals.css
+├── layout.tsx
+└── page.tsx
+```
+
+---
+
+# Installation
+
+## Clone the repository
+
+```bash
+git clone <your-repository-url>
+```
+
+---
+
+## Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Dependencies Used
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Install these packages if needed:
 
-## Learn More
+```bash
+npm install recharts lucide-react
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Screenshots
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Add screenshots of:
+- Dashboard
+- Analytics
+- Documents
+- Notifications
+- Profile
 
-## Deploy on Vercel
+inside this section later.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Future Improvements
+
+- Firebase Authentication
+- Dark Mode
+- Database Integration
+- Real API Data
+- File Upload Backend
+- AI Chat Assistant
+- Team Collaboration
+- Payment Integration
+
+---
+
+# Author
+
+Aryan Gupta
+
+Frontend Developer  
+Next.js • React • TypeScript • Tailwind CSS
+
+---
+
+# License
+
+This project is open-source and available under the MIT License.
